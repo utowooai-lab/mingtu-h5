@@ -1,0 +1,8 @@
+node_modules
+.npm-cache
+dist
+.git
+.DS_Store
+*.zip
+implementation-*.png
+design-qa.md
